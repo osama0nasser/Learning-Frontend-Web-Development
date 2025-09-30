@@ -1,0 +1,369 @@
+.home {
+  height: 100vh;
+  background-image: linear-gradient(rgba(0, 0, 0, 0.7)), url(../images/home-img.jpg);
+  background-position: center center;
+  background-size: cover;
+  color: white !important;
+}
+
+nav.navbar {
+  z-index: 10;
+}
+
+nav.navbar a {
+  color: white !important;
+}
+
+.home h1 {
+  font-size: 4rem;
+}
+
+.home .content p {
+  font-size: 2rem;
+}
+
+.typing::after {
+  content: "Photographer|";
+  animation: p-Animation infinite 18s steps(1, end);
+}
+
+@keyframes p-Animation {
+  0%    { content: "Photographer|"; }
+  1.5%  { content: "Photographe|"; }
+  3%    { content: "Photograph|"; }
+  4.5%  { content: "Photograp|"; }
+  6%    { content: "Photogra|"; }
+  7.5%  { content: "Photogr|"; }
+  9%    { content: "Photog|"; }
+  10.5% { content: "Photo|"; }
+  12%   { content: "Phot|"; }
+  13.5% { content: "Pho|"; }
+  15%   { content: "Ph|"; }
+  16.5% { content: "P|"; }
+  18%   { content: "|"; }
+
+  19.5% { content: "D|"; }
+  21%   { content: "De|"; }
+  22.5% { content: "Des|"; }
+  24%   { content: "Desi|"; }
+  25.5% { content: "Desig|"; }
+  27%   { content: "Design|"; }
+  28.5% { content: "Designe|"; }
+  30%   { content: "Designer|"; }
+  31.5% { content: "Designer|"; }
+  33%   { content: "Designe|"; }
+  34.5% { content: "Design|"; }
+  36%   { content: "Desig|"; }
+  37.5% { content: "Desi|"; }
+  39%   { content: "Des|"; }
+  40.5% { content: "De|"; }
+  42%   { content: "D|"; }
+  43.5% { content: "|"; }
+
+  45%   { content: "F|"; }
+  46.5% { content: "Fr|"; }
+  48%   { content: "Fre|"; }
+  49.5% { content: "Free|"; }
+  51%   { content: "Freel|"; }
+  52.5% { content: "Freela|"; }
+  54%   { content: "Freelan|"; }
+  55.5% { content: "Freelanc|"; }
+  57%   { content: "Freelance|"; }
+  58.5% { content: "Freelancer|"; }
+  60%   { content: "Freelancer|"; }
+  61.5% { content: "Freelance|"; }
+  63%   { content: "Freelanc|"; }
+  64.5% { content: "Freelan|"; }
+  66%   { content: "Freela|"; }
+  67.5% { content: "Freel|"; }
+  69%   { content: "Free|"; }
+  70.5% { content: "Fre|"; }
+  72%   { content: "Fr|"; }
+  73.5% { content: "F|"; }
+  75%   { content: "|"; }
+
+  76.5% { content: "P|"; }
+  78%   { content: "Ph|"; }
+  79.5% { content: "Pho|"; }
+  81%   { content: "Phot|"; }
+  82.5% { content: "Photo|"; }
+  84%   { content: "Photog|"; }
+  85.5% { content: "Photogr|"; }
+  87%   { content: "Photogra|"; }
+  88.5% { content: "Photograp|"; }
+  90%   { content: "Photograph|"; }
+  91.5% { content: "Photographe|"; }
+  93%   { content: "Photographer|"; }
+  100%  { content: "Photographer|"; }
+}
+
+
+.about .right-side div {
+  font-size: 1.2rem;
+}
+
+/* about section 2 */
+.resume .resume-title {
+  font-size: 26px;
+  font-weight: 700;
+  margin-top: 20px;
+  margin-bottom: 20px;
+  color: #222;
+}
+
+.resume .resume-item {
+  position: relative;
+  padding: 0 0 20px 20px;
+  border-left: 2px solid #0563bb;
+  margin-top: -2px;
+}
+
+.resume .resume-item:last-child {
+  padding-bottom: 0;
+}
+
+.resume .resume-item::before {
+  content: "";
+  position: absolute;
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  left: -9px;
+  top: 0;
+  background: #fff;
+  border: 2px solid #0563bb;
+}
+
+.resume .resume-item h4 {
+  font-size: 18px;
+  font-weight: 600;
+  text-transform: uppercase;
+  margin-bottom: 10px;
+}
+
+.resume .resume-item h5 {
+  font-size: 16px;
+  background: #eef0f4;
+  padding: 5px 15px;
+  display: inline-block;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.resume .resume-item p {
+  margin-bottom: 10px;
+  font-style: italic;
+}
+
+.resume .resume-item ul {
+  padding-left: 20px;
+}
+
+.resume .resume-item ul li {
+  padding-bottom: 10px;
+}
+
+/* services */
+.services .service-box {
+  background: #fff;
+  padding: 30px;
+  transition: all 0.4s ease;
+  border-radius: 8px;
+  box-shadow: 0px 2px 15px rgba(0, 0, 0, 0.05);
+  position: relative;
+}
+
+.services .service-box .icon {
+  font-size: 36px;
+  background-color: #0078ff;
+  color: white;
+  margin-bottom: 15px;
+  width: 70px;
+  height: 70px;
+  line-height: 70px;
+  border-radius: 50%;
+  display: inline-block;
+  text-align: center;
+}
+
+.services .service-box h4 {
+  font-weight: 700;
+  margin-bottom: 15px;
+  font-size: 20px;
+  transition: all 0.4s ease;
+}
+
+.services .service-box p {
+  font-size: 14px;
+  color: #6c757d;
+}
+
+.services .service-box::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 3px;
+  width: 0;
+  margin: auto;
+  background: #0078ff;
+  transition: width 0.4s ease;
+}
+
+.services .service-box:hover {
+  transform: scale(1.05);
+}
+
+.services .service-box:hover h4 {
+  color: #0078ff;
+}
+
+.services .service-box:hover::after {
+  width: 100%;
+}
+
+.stats {
+  min-height: 60vh;
+  background-image: linear-gradient(rgba(53,137,233, .5), rgba(53,137,233, .5)), url(../images/stats-bg.jpg);
+  background-position: center;
+  background-size: cover;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  padding: 40px 0;
+}
+
+.stats span {
+  font-size: 48px;
+}
+
+.stats p {
+  margin: 0;
+  font-size: 18px;
+}
+
+
+
+/* portfolio */
+
+.portfolio-filters a {
+  text-decoration: none;
+  color: #222;
+} 
+
+.portfolio-item {
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.portfolio-overlay {
+  position: absolute;
+  left: 10px;
+  right: 10px;
+  bottom: -100px;
+  background: rgba(255, 255, 255, 0.7);
+  color: black;
+  opacity: 0;
+  transition: all 0.4s ease-in-out;
+}
+
+.portfolio-item:hover .portfolio-overlay {
+  opacity: 1;
+  left: 10px;
+  right: 10px;
+  bottom: 10px;
+}
+
+.portfolio-overlay h5 {
+  font-size: 20px;
+  margin-bottom: 5px;
+}
+
+.portfolio-overlay p {
+  font-size: 14px;
+}
+
+.portfolio-overlay a {
+  color: #fff;
+  font-size: 24px;
+  margin-top: 10px;
+  display: inline-block;
+}
+
+/* Pricing Section */
+.pricing-section {
+  padding: 60px 0;
+  text-align: center;
+}
+.pricing-section h2 {
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+.pricing-table {
+  max-width: 700px;
+  margin: auto;
+}
+.pricing-table .row {
+  border-bottom: 1px dashed #ccc;
+  padding: 10px 0;
+}
+.pricing-table .price {
+  color: #007bff;
+  font-weight: bold;
+}
+
+/* FAQ Section */
+.faq-section {
+  padding: 60px 0;
+}
+.faq-section h2 {
+  font-weight: bold;
+}
+.faq-section .accordion-button {
+  font-weight: 500;
+}
+
+/* Testimonial Slider */
+.testimonial-section {
+  background: linear-gradient(rgba(53,137,233, .5), rgba(53,137,233, .5)), url(../images/testimonials-bg.jpg) no-repeat center center/cover;
+  padding: 80px 0;
+  color: white;
+  text-align: center;
+  position: relative;
+}
+.testimonial-section .testimonial {
+  max-width: 700px;
+  margin: auto;
+}
+.testimonial-section img {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  margin-bottom: 15px;
+}
+.testimonial-section .stars {
+  color: gold;
+  margin-bottom: 15px;
+}
+
+.testimonial-section .carousel-indicators {
+  bottom: -40px;
+}
+
+
+.line {
+  width: 60px;
+  height: 3px;
+  background: #007bff;
+  margin: 10px auto;
+  border-radius: 2px;
+}
+
+.info-box {
+  transition: all 0.3s ease;
+}
+.info-box:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}

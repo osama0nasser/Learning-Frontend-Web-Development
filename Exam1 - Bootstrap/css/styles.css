@@ -1,0 +1,304 @@
+:root {
+    --main-color: #1c1c1c;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    margin: 0;
+}
+
+.home {
+    height: 100vh;
+    background: linear-gradient(rgba(0, 0, 0, .6)), url(../images/home.jpg) center / cover;
+}
+
+
+/* navbar */
+.nav-link.active {
+    border-bottom: 1px solid black;
+}
+
+/* About */
+.progress-bar {
+    background-color: var(--main-color);
+}
+
+.btn-dark {
+    border-radius: 5px;
+}
+
+.about-img {
+    max-width: 100%;
+    border-radius: 10px;
+}
+
+.btn-outline-dark {
+    border-radius: 5px;
+    transition: all 0.3s ease;
+}
+
+.btn-dark:hover {
+    background-color: #fff !important;
+    color: var(--main-color) !important;
+    border: 1px solid #000 !important;
+}
+
+/* services */
+.service-card {
+    background: #fff;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    padding: 30px;
+    text-align: center;
+    transition: all 0.3s ease;
+}
+
+.service-card i {
+    font-size: 40px;
+    background: #f5f5f5;
+    padding: 20px;
+    border-radius: 50%;
+    color: #555;
+    transition: all 0.3s ease;
+}
+
+.service-card h5 {
+    font-weight: bold;
+    margin-top: 20px;
+    margin-bottom: 15px;
+}
+
+.service-card:hover i {
+    background: #000;
+    color: #fff;
+}
+
+
+/* portfolio */
+
+.portfolio-item {
+    position: relative;
+    overflow: hidden;
+    border-radius: 5px;
+}
+
+.portfolio-item img {
+    width: 100%;
+    display: block;
+    transition: transform 0.4s ease;
+}
+
+.portfolio-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(255, 255, 255, 0.9);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    opacity: 0;
+    transition: all 0.4s ease;
+}
+
+.portfolio-overlay h5 {
+    margin-bottom: 15px;
+    font-weight: bold;
+    color: #000;
+}
+
+.portfolio-icons {
+    display: flex;
+    gap: 10px;
+}
+
+.portfolio-icons a {
+    width: 40px;
+    height: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #000;
+    color: #fff;
+    border-radius: 50%;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+.portfolio-icons a:hover {
+    background: #fff;
+    color: #000;
+    border: 1px solid #000;
+}
+
+.portfolio-item:hover img {
+    transform: scale(1.1);
+}
+
+.portfolio-item:hover .portfolio-overlay {
+    opacity: 1;
+}
+
+/* testimonial */
+
+.bg-gray {
+    background: #f7f7f7;
+}
+
+.testimonial-section {
+    padding: 80px 0;
+    text-align: center;
+}
+
+.testimonial-section h2 {
+    font-weight: 700;
+    margin-bottom: 40px;
+}
+
+.testimonial-text {
+    font-size: 18px;
+    color: #6c757d;
+    margin: 20px auto;
+    max-width: 700px;
+}
+
+.testimonial-img {
+    width: 100px;
+    height: 100px;
+    object-fit: cover;
+    border-radius: 50%;
+    margin: 20px auto;
+}
+
+.carousel-indicators [data-bs-target] {
+    background-color: gray;
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+}
+
+
+/* Counter Section */
+.counter-box {
+    text-align: center;
+    padding: 30px 10px;
+}
+
+.counter-box i {
+    font-size: 40px;
+    margin-bottom: 10px;
+    color: #000;
+}
+
+.counter-box h3 {
+    font-weight: 700;
+    margin: 10px 0;
+}
+
+.counter-box p {
+    color: #6c757d;
+}
+
+/* Our Team */
+.team-member {
+    position: relative;
+    overflow: hidden;
+    border-radius: 6px;
+    background: #f8f9fa;
+}
+
+.team-member img {
+    width: 100%;
+    display: block;
+}
+
+.team-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(255, 255, 255, 0.85);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    opacity: 0;
+    transition: all 0.4s ease;
+}
+
+.team-member:hover .team-overlay {
+    opacity: 1;
+}
+
+.team-overlay a {
+    color: #000;
+    font-size: 18px;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    border: 1px solid #000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: 0.3s;
+}
+
+.team-overlay a:hover {
+    background: #000;
+    color: #fff;
+}
+
+.team-info {
+    background: #333;
+    color: #fff;
+    text-align: center;
+    padding: 15px;
+}
+
+.team-info h5 {
+    margin: 0;
+    font-weight: 600;
+}
+
+.team-info p {
+    margin: 0;
+    font-size: 14px;
+}
+
+/* Contact Section */
+.contact-section {
+    padding: 80px 0;
+    text-align: center;
+}
+
+.contact-info {
+    margin-bottom: 40px;
+}
+
+.contact-info i {
+    font-size: 30px;
+    margin-bottom: 10px;
+    color: #000;
+}
+
+.contact-info p {
+    margin: 0;
+    color: #6c757d;
+}
+
+a {
+    text-decoration: none;
+}
+
+
+footer {
+    height: 10vh;
+    color: #6c757d;
+}

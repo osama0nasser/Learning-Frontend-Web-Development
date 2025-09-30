@@ -1,0 +1,345 @@
+* {
+    margin: 0px;
+    /* font-family: "Alegreya Sans", sans-serif; */
+}
+
+/* Intro Section */
+
+.intro {
+    background-image: url(./images/drew-coffman-1872.jpg);
+    background-position: center center;
+    background-size: 100% 100%;
+    height: 100vh;
+    color: white;
+    padding-top: 1px;
+}
+
+/* Navbar */
+
+.nav {
+    padding-top: 20px;
+    width: 85%;
+    margin: auto;
+}
+
+.nav .logo {
+    float: left;
+}
+
+.nav .pages-list {
+    float: right;
+    padding-top: 10px;
+}
+
+.nav .clr {
+    clear: both;
+}
+
+.nav ul li {
+    display: inline-block;
+    padding: 0px 15px;
+    font-size: 18px;
+}
+
+.nav ul a {
+    text-decoration: none;
+    color: white;
+}
+
+/* Intro Content */
+
+.intro-content {
+    text-align: center;
+    width: 40%;
+    margin: 15% auto;
+}
+
+.intro-content h1 {
+    font-size: 70px;
+    padding: 15px 0;
+}
+
+.intro-content p {
+    font-size: 20px;
+    font-family: "Alegreya Sans", sans-serif;
+}
+
+.btn {
+    margin-top: 30px;
+}
+
+.intro-btn {
+    border-radius: 4px;
+    margin-bottom: 12px;
+    color: #fff;
+    padding: 15px 28px;
+    font-weight: 700;
+}
+
+.btn .btn1 {
+    background-color: #8e7754;
+    border: none;
+    padding: 16.5px 29px;
+    margin-right: 5px;
+}
+
+.btn .btn2 {
+    background-color: transparent;
+    border: 2px white solid;
+}
+
+/* Who we section */
+
+.who-we {
+    height: 100vh;
+    padding: 50px;
+}
+
+.who-we-content {
+    width: 85%;
+    margin: auto;
+}
+
+.who-we .alexandru-img {
+    float: left;
+    width: 50%;
+}
+
+img {
+    width: 100%;
+}
+
+.who-we .who-we-text {
+    padding-top: 50px;
+    width: 40%;
+    float: right;
+}
+
+h2 {
+    font-size: 32px;
+    font-weight:50;
+    color: #303030;
+}
+
+.who-we-text p {
+    font-family: "Alegreya Sans", sans-serif;
+    margin: 30px 0px;
+    font-size: 17PX;
+    color: #686868;
+    line-height: 1.86em;
+}
+
+.who-we-text ul {
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+}
+
+.who-we-text li {
+    margin: 10px 0;
+}
+
+.who-we-text li span {
+    color: #686868;
+}
+
+.who-we-text i {
+    display: inline-block;
+    border: .5px solid lightgray;
+    height: 44px;
+    width: 44px;
+    border-radius: 50%;
+    color: #8e7754;
+    text-align: center;
+    line-height: 44px; 
+    font-size: 20px;
+    margin-right: 10px;
+}
+
+
+/* Our location section */
+
+.our-location {
+    height: 100vh;
+    padding: 50px;
+    background: #f8f8f8;
+}
+
+.our-location-content {
+    margin: auto;
+    width: 85%;
+}
+
+.our-location-content .info {
+    padding-top: 50px;
+    width: 40%;
+    float: left;
+}
+
+.our-location-content .info p {
+    margin-top: 35px;
+    font-family: "Alegreya Sans", sans-serif;
+    margin: 30px 0px;
+    font-size: 17PX;
+    color: #686868;
+    line-height: 1.86em;
+}
+
+.our-location-content .img {
+    width: 50%;
+    float: right;
+}
+
+
+/* Our baking section */
+
+.our-baking {
+    height: 100vh;
+    padding: 50px;
+}
+
+.our-baking-content {
+    margin: auto;
+    width: 85%;
+}
+
+.our-baking-content .header {
+    text-align: center;
+}
+
+.our-baking-content .header p {
+    color: #888;
+    margin: 20px auto 0;
+}
+
+.our-baking-content .item {
+    float: left;
+    width: 28%;
+    text-align: center;
+    margin: 40px 20px 0px;
+}
+
+.our-baking-content .item h3 {
+    margin-top: 10px;
+    color: #303030;
+    font-size: 22px;
+    font-weight: 100;
+}
+
+.our-baking-content .item p {
+    margin-top: 20px;
+    color: #686868;
+    font-size: 17px;
+    font-family: "Alegreya Sans", sans-serif;
+}
+
+/* Contact Information */
+
+.contact {
+    height: 100vh;
+    padding: 50px;
+    background: #f8f8f8
+}
+
+.contact-content {
+    width: 85%;
+    margin: auto;
+}
+
+.contact-content .info {
+    float: left;
+    width: 40%;
+}
+
+.contact-content .info p {
+    color: #888;
+    margin: 30px auto;
+    line-height: 1.8em;
+}
+
+.contact-content .info ul {
+    margin-top: 30px;
+    list-style-type: none;
+    padding: 0;
+}
+
+.contact-content .info ul li {
+    margin: 20px 0;
+}
+
+.contact-content .info i {
+    display: inline-block;
+    height: 33px;
+    width: 33px;
+    border-radius: 50%;
+    color: #fff;
+    background: #8e7754;
+    text-align: center;
+    line-height: 33px; 
+    margin-right: 10px;
+    vertical-align: middle;
+}
+
+.contact-content .info span {
+    display: inline-block;
+    vertical-align: middle;
+    color: #686868;
+}
+
+.contact-content .map {
+    width: 40%;
+    float: right;
+}
+
+/* Footer */
+
+.footer {
+    height: 60vh;
+    padding: 50px;
+    background: #403d38;
+}
+
+.footer .footer-content {
+    width: 85%;
+    margin: auto;
+}
+
+.footer-content a {
+    text-decoration: none;
+    color: #888;
+}
+
+h4 {
+    color: #fff;
+    margin-bottom: 30px;
+}
+
+.footer-divs {
+    float: left;
+    width: 21%;
+    color: #888;
+    margin-right: 30px;
+}
+
+.footer-divs p, .footer-divs li {
+    margin: 20px 0px;
+}
+
+.footer-divs ul {
+    padding: 0px;
+    list-style-type: none;
+}
+
+.copyright {
+    height: 40vh;
+    padding: 50px;
+    background-color: #353330;
+    text-align: center;
+    color: #888;
+}
+
+.copyright .logo {
+    width: 40%;
+    margin: auto;
+    margin-bottom: 30px;
+}
