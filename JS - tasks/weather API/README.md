@@ -1,0 +1,1 @@
+This task uses a weather API to fetch the 3-day forecast for any selected city.
